@@ -1,0 +1,100 @@
+:root {
+  --ml-yellow: #FFE600;
+  --ml-blue: #3483FA;
+  --ml-dark-blue: #2D3277;
+  --ml-light-blue: #E6F3FF;
+  --ml-gray: #999999;
+  --ml-dark-gray: #333333;
+  --ml-light-gray: #F5F5F5;
+}
+
+/* MercadoLibre custom styles */
+.ml-button-primary {
+  background-color: var(--ml-blue);
+  transition: all 0.2s ease;
+}
+
+.ml-button-primary:hover {
+  background-color: #2968D1;
+  transform: translateY(-1px);
+}
+
+.ml-button-secondary {
+  background-color: var(--ml-yellow);
+  color: var(--ml-dark-blue);
+  transition: all 0.2s ease;
+}
+
+.ml-button-secondary:hover {
+  background-color: #F0D500;
+  transform: translateY(-1px);
+}
+
+.ml-rating-stars {
+  color: #FFB800;
+}
+
+.ml-price-text {
+  color: var(--ml-dark-gray);
+}
+
+.ml-discount-badge {
+  background-color: #00A650;
+}
+
+/* Image gallery styles */
+.image-gallery {
+  position: relative;
+}
+
+.image-gallery img {
+  transition: transform 0.3s ease;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Product card shadow */
+.product-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive grid */
+@media (max-width: 768px) {
+  .product-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) {
+  .product-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Loading animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.loading-shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200px 100%;
+  animation: shimmer 1.5s infinite;
+}

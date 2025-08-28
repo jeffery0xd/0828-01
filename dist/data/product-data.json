@@ -1,0 +1,147 @@
+{
+  "id": "29784371",
+  "sku": "29784371-0-0-0-0-0-0",
+  "name": "Apple iPhone 16 Pro 512GB - Titanio Blanco (Distribuidor Autorizado)",
+  "brand": "Apple",
+  "model": "iPhone 16 Pro",
+  "images": [
+    "/images/iphone-pro-white-titanium-front-back-official-product-image.jpg",
+    "/images/iPhone-16-Pro-White-Titanium-Side-View-Product-Image.jpg",
+    "/images/iPhone-Pro-White-Titanium-Dual-Angle-Product-Image.jpg",
+    "/images/iphone-pro-white-titanium-front-view.jpg",
+    "/images/iphone-16-pro-white-titanium-side-view-product-close-up.jpg",
+    "/images/iphone-16-pro-triple-camera-system-close-up.jpg"
+  ],
+  "price": {
+    "current": 899,
+    "original": 899,
+    "currency": "MXN",
+    "discount": 0,
+    "usd_price": 49,
+    "usd_original": 49
+  },
+  "colors": [
+    {
+      "name": "Titanio Blanco",
+      "code": "white-titanium",
+      "selected": true,
+      "images": [
+        "/images/iphone-pro-white-titanium-front-back-official-product-image.jpg",
+        "/images/iPhone-16-Pro-White-Titanium-Side-View-Product-Image.jpg",
+        "/images/iPhone-Pro-White-Titanium-Dual-Angle-Product-Image.jpg",
+        "/images/iphone-pro-white-titanium-front-view.jpg",
+        "/images/iphone-16-pro-white-titanium-side-view-product-close-up.jpg",
+        "/images/iphone-16-pro-triple-camera-system-close-up.jpg"
+      ]
+    },
+    {
+      "name": "Negro",
+      "code": "black-titanium",
+      "selected": false,
+      "images": [
+        "/images/iPhone_16_Pro_Black_Titanium_Official_Product_Image.jpg",
+        "/images/iPhone-16-Pro-Black-Titanium-Side-Angle-Product-Shot.jpg",
+        "/images/iphone-16-pro-black-titanium-triple-camera-closeup.jpg",
+        "/images/iPhone_16_Pro_Black_Titanium_Official_Product_Image.jpg",
+        "/images/iPhone-16-Pro-Black-Titanium-Side-Angle-Product-Shot.jpg",
+        "/images/iphone-16-pro-black-titanium-triple-camera-closeup.jpg"
+      ]
+    }
+  ],
+  "storage": [
+    {
+      "capacity": "512GB",
+      "price": 899,
+      "selected": true,
+      "checkout_url": "https://www.mercadolidermx.com/express/checkout?sku_code=29784371-19172200-84992300-0-0-0-0&quantity=1"
+    },
+    {
+      "capacity": "1TB",
+      "price": 1299,
+      "selected": false,
+      "checkout_url": "https://www.mercadolidermx.com/express/checkout?sku_code=29784371-19172200-84992301-0-0-0-0&quantity=1"
+    }
+  ],
+  "specifications": {
+    "display": {
+      "size": "6.3 pulgadas",
+      "type": "Super Retina XDR OLED",
+      "resolution": "2622 x 1206 píxeles",
+      "ppi": "460 ppi",
+      "refresh_rate": "120Hz ProMotion",
+      "brightness": "2000 nits (pico)"
+    },
+    "processor": {
+      "chip": "A18 Pro",
+      "cpu": "6 núcleos (2 rendimiento + 4 eficiencia)",
+      "gpu": "6 núcleos",
+      "neural_engine": "16 núcleos"
+    },
+    "camera": {
+      "main": "48MP ƒ/1.78 con OIS",
+      "ultra_wide": "48MP ƒ/2.2, 120°",
+      "telephoto": "12MP ƒ/2.8, zoom óptico 5x",
+      "front": "12MP ƒ/1.9 TrueDepth"
+    },
+    "physical": {
+      "dimensions": "149.6 × 71.5 × 8.25 mm",
+      "weight": "199 g",
+      "material": "Titanio de grado aeroespacial",
+      "water_resistance": "IP68 (6 metros hasta 30 min)"
+    },
+    "battery": {
+      "video_playback": "Hasta 27 horas",
+      "charging": "USB-C con carga rápida",
+      "wireless": "MagSafe y Qi2"
+    },
+    "connectivity": [
+      "5G NR (sub‑6 GHz y mmWave)",
+      "Wi-Fi 7 (802.11be) con MIMO 4x4",
+      "Bluetooth 5.3",
+      "GPS de doble frecuencia (L1 y L5)",
+      "NFC con modo lector",
+      "USB-C 3.2 Gen 2"
+    ]
+  },
+  "features": [
+    "Apple Intelligence integrado",
+    "Botón de control de cámara",
+    "Grabación de video 4K Dolby Vision a 120 fps",
+    "Face ID avanzado",
+    "SOS de emergencia vía satélite",
+    "Pantalla Always-On",
+    "Dynamic Island",
+    "ProRAW y ProRes",
+    "Modo Acción para video",
+    "Modo Cine 4K"
+  ],
+  "shipping": {
+    "free": true,
+    "estimated_days": "1-3 días hábiles",
+    "same_day": true,
+    "regions": ["Ciudad de México", "Guadalajara", "Monterrey"]
+  },
+  "warranty": {
+    "manufacturer": "1 año Apple",
+    "extended": "AppleCare+ disponible",
+    "return_policy": "30 días para devolución"
+  },
+  "seller": {
+    "name": "MercadoLíder MX",
+    "reputation": "MercadoLíder Platinum",
+    "rating": 4.8,
+    "sales": "10,000+ ventas"
+  },
+  "checkout_url": "https://www.mercadolidermx.com/express/checkout?sku_code=29784371-0-0-0-0-0-0&quantity=1",
+  "reviews": {
+    "average": 4.7,
+    "total": 1247,
+    "distribution": {
+      "5": 856,
+      "4": 298,
+      "3": 67,
+      "2": 18,
+      "1": 8
+    }
+  }
+}
